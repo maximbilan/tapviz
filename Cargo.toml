@@ -1,0 +1,23 @@
+[package]
+name = "tapviz"
+version = "0.1.0"
+edition = "2024"
+rust-version = "1.85"
+description = "A terminal music visualizer for whatever your Mac is playing, with a Christmas tree"
+license = "MIT"
+repository = "https://github.com/maximbilan/tapviz"
+readme = "README.md"
+keywords = ["audio", "visualizer", "terminal", "spectrum", "christmas"]
+categories = ["command-line-utilities", "multimedia::audio", "visualization"]
+exclude = ["assets/", "examples/"]
+
+[dependencies]
+anyhow = "1.0.105"
+cpal = "0.18"
+crossterm = "0.29"
+hound = "3.5"
+realfft = "3.5"
+rtrb = "0.4"
+
+[profile.release]
+lto = "thin"
